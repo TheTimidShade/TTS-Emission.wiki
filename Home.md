@@ -1,3 +1,3 @@
 - [Script version install instructions](https://github.com/TheTimidShade/Timid-Emission/wiki/Script-version-install-instructions)
-- Available settings
+- [Available settings](https://github.com/TheTimidShade/Timid-Emission/wiki/Available-settings)
 - Function documentation
