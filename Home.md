@@ -1,1 +1,3 @@
-Welcome to the Timid-Emission wiki!
+- [Script version install instructions](https://github.com/TheTimidShade/Timid-Emission/wiki/Script-version-install-instructions)
+- Available settings
+- Function documentation
