@@ -1,4 +1,3 @@
-## Installation Instructions
 1. Download the script files via the green 'Code' button in the top right of the repository. Extract the ZIP file somewhere easily accessible.
 2. Open your mission folder. You can do this from the 3den Editor using (Scenario > Open Scenario Folder).
 3. Copy the 'scripts' folder into your mission folder.
