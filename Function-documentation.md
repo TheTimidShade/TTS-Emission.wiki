@@ -42,7 +42,7 @@ Players and AI are considered 'sheltered' if one or more of the following condit
 - They are more than 2m underwater.
 - Their variable name or unit type is in `tts_emission_immuneUnits`.  
 
-This function will always return false if 'Knockout all' or 'Kill all' is the selected effect for that unit type.
+This function will always return false if 'Knockout all' or 'Kill all' is the selected effect for that unit type.  
 E.g. If the unit is a player and `tts_emission_playerEffect` is set to 'Kill all' it will return false.
 
 Parameters:  
