@@ -1,9 +1,9 @@
 
 ## Default settings
 ```sqf
-tts_emission_emissionType = 0; // 'Map Sweep' emission
 tts_emission_playerEffect = 0; // Kill unsheltered
 tts_emission_aiEffect = 1; // Knockout unsheltered
+tts_emission_vehicleEffect = 3; // Disable engine (if engine is on)
 tts_emission_aircraftEffect = 0; // Lightning bolt
 tts_emission_sirenType = 0; // Classic
 tts_emission_useSirenObject = false;
@@ -31,13 +31,23 @@ A player unit is considered 'unsheltered' if they do not have a valid roof withi
 
 Units outside during a 'Kill unsheltered' emission will be knocked out instead if they are wearing protection equipment. 'Kill all' and 'Knockout all' will ALWAYS kill/knockout units when the wave passes, regardless of whether or not they are wearing protection equipment.
 
+### tts_emission_vehicleEffect
+Can be any number 0-4. Default value is 3.  
+0 = Lightning bolt  
+1 = Disable engine  
+2 = Lightning bolt (if engine is on)  
+3 = Disable engine (if engine is on)  
+4 = No effect  
+
+Currently only vehicles that have a player/AI in them are affected. If options 2 or 3 are used, the vehicle will only be affected by the wave if the engine is turned on as the wave passes over.
+
 ### tts_emission_aircraftEffect
 Can be any number 0-2. Default value is 0.  
 0 = Lightning bolt  
 1 = Disable engine  
 2 = No effect  
 
-Aircraft will be affected if they are more than 15m above terrain level. 'Lightning bolt' setting will use a Zeus lightning strike to strike aircraft out of the sky when the wave passes them, 'Disable Engine' will deliver critical damage to the engine of the aircraft.
+This setting applies to any vehicles that are more than 10m above ground/sea level and not 'grounded' (touching the floor).
 
 ### tts_emission_sirenType
 Can be any number 0-2. Default value is 0.  
