@@ -37,16 +37,14 @@ Example:
 ___
 ### tts_emission_fnc_isSafe  
 Tests if the given unit is 'sheltered' from the emission. 'Safe shelter objects' are considered to be anything that inherits from the classes defined in `tts_emission_shelterTypes`. By default these are 'Building', 'Car', 'Tank', 'Air' or 'Ship'.  
-Players are considered 'sheltered' if one or more of the following conditions are met:
+Players and AI are considered 'sheltered' if one or more of the following conditions are met:
 - There is a safe shelter object over their head within 30m.
 - They are more than 2m underwater.
 - Their variable name or unit type is in `tts_emission_immuneUnits`.  
 
-AI are considered 'sheltered' if one or more of the following conditions are met:
-- They are within 20m of safe shelter.
-- They are more than 2m underwater.
-- Their variable name or unit type is in `tts_emission_immuneUnits`. 
-```
+This function will always return false if 'Knockout all' or 'Kill all' is the selected effect for that unit type.
+E.g. If the unit is a player and `tts_emission_playerEffect` is set to 'Kill all' it will return false.
+
 Parameters:  
   0: OBJECT - Unit to check
 Returns:  
